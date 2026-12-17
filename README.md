@@ -1,4 +1,4 @@
-# Lab10Web - PHP OOP, Framework Modular, dan Autentikasi Session
+# Lab12Web - PHP OOP, Framework Modular, dan Autentikasi Session
 
 **Praktikum 11** menambahkan registrasi, login, logout, session, dan hak akses (role) ke base project Praktikum 10.
 **Praktikum 12** menambahkan REST API (JSON) untuk artikel dan halaman dinamis berbasis Fetch/AJAX.
